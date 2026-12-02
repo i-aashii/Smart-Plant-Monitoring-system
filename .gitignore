@@ -1,0 +1,12 @@
+# Secrets - never commit credentials
+secrets.h
+credentials.h
+*.env
+
+# Arduino / OS / editor
+build/
+*.bin
+*.elf
+.vscode/
+.DS_Store
+Thumbs.db
